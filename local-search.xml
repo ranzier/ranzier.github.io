@@ -488,9 +488,9 @@
     
     <categories>
       
-      <category>JAVA</category>
-      
       <category>AI项目</category>
+      
+      <category>JAVA</category>
       
     </categories>
     
@@ -555,9 +555,9 @@
     
     <tags>
       
-      <tag>八股</tag>
-      
       <tag>JVM</tag>
+      
+      <tag>八股</tag>
       
       <tag>StringTable</tag>
       
@@ -793,11 +793,11 @@
       
       <tag>AI</tag>
       
+      <tag>LLM</tag>
+      
       <tag>Transformer</tag>
       
       <tag>Attention</tag>
-      
-      <tag>LLM</tag>
       
     </tags>
     
@@ -857,13 +857,13 @@
     
     <tags>
       
-      <tag>JAVA</tag>
-      
       <tag>AI</tag>
       
-      <tag>RAG</tag>
+      <tag>JAVA</tag>
       
       <tag>Spring AI</tag>
+      
+      <tag>RAG</tag>
       
     </tags>
     
@@ -954,11 +954,11 @@
     
     <tags>
       
-      <tag>JAVA</tag>
-      
       <tag>AI</tag>
       
       <tag>Agent</tag>
+      
+      <tag>JAVA</tag>
       
       <tag>Spring AI</tag>
       
@@ -980,9 +980,9 @@
     
     <categories>
       
-      <category>JAVA</category>
-      
       <category>AI项目</category>
+      
+      <category>JAVA</category>
       
     </categories>
     
@@ -1195,9 +1195,9 @@
     
     <categories>
       
-      <category>JAVA</category>
-      
       <category>AI项目</category>
+      
+      <category>JAVA</category>
       
     </categories>
     
@@ -1370,9 +1370,9 @@
       
       <tag>LeetCode</tag>
       
-      <tag>hot100</tag>
-      
       <tag>JAVA</tag>
+      
+      <tag>hot100</tag>
       
     </tags>
     
@@ -1523,9 +1523,9 @@
       
       <tag>JAVA</tag>
       
-      <tag>学习</tag>
-      
       <tag>SpringCloud</tag>
+      
+      <tag>学习</tag>
       
     </tags>
     
@@ -1552,9 +1552,9 @@
     
     <tags>
       
-      <tag>学习</tag>
-      
       <tag>SpringCloud</tag>
+      
+      <tag>学习</tag>
       
       <tag>Elasticsearch</tag>
       
@@ -1583,9 +1583,9 @@
     
     <tags>
       
-      <tag>学习</tag>
-      
       <tag>SpringCloud</tag>
+      
+      <tag>学习</tag>
       
       <tag>RabbitMQ</tag>
       
@@ -1643,9 +1643,9 @@
     
     <tags>
       
-      <tag>学习</tag>
-      
       <tag>SpringCloud</tag>
+      
+      <tag>学习</tag>
       
       <tag>MybatisPlus</tag>
       
